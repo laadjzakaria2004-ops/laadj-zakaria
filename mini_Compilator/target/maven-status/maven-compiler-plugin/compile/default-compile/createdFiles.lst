@@ -1,0 +1,10 @@
+com\mycompany\mini_compilator\Main$1.class
+com\mycompany\mini_compilator\FileReader.class
+com\mycompany\mini_compilator\Keywords.class
+com\mycompany\mini_compilator\SimpleLexer.class
+com\mycompany\mini_compilator\Identifier.class
+com\mycompany\mini_compilator\Token.class
+com\mycompany\mini_compilator\Main.class
+com\mycompany\mini_compilator\Parser.class
+com\mycompany\mini_compilator\Symbols.class
+com\mycompany\mini_compilator\TokenType.class
